@@ -1,0 +1,16 @@
+{
+  "name": "openrouter.ai-cli",
+  "version": "1.0.0",
+  "description": "A simple CLI script that sends prompts to OpenRouter AI API.",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.7"
+  }
+}
